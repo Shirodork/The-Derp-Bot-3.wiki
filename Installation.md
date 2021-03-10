@@ -18,7 +18,7 @@ Using the terminal or CMD, access the directory that the bot is stored in. In or
 You should see that all dependencies are installed. 
 ***
 ## Creating your own Config
-Provided with the bot is an example config. This example config tells you exactly everything that you need to run all code in the bot. Please note that you will need to set up accounts and obtain API keys for the following APIs:
+Provided with the bot is an example config. This example config tells you exactly everything that you need to run all code in the bot. Once you are done editing the config, rename the config.example.js to config.js! **Please note that you will need to set up accounts and obtain API keys for the following APIs:**
 
 #### APIs
 * [Discord Developer Portal]()
