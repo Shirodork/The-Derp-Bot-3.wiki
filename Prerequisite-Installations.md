@@ -9,10 +9,12 @@ The bot requires a few programs in order to be hosted on your own machine. Pleas
 ***
 #### Node JS 
 The Node JS installer can be found here: https://nodejs.org/en/download/
+
 Be sure to install, at minimum, version 12. Version 14+ is recommended!
 
 Follow all instructions through the installation. 
 **Be sure to check the "Automatically Install the Necessary Tools" checkbox when prompted!**
+
 ![](https://user-images.githubusercontent.com/3109072/68096791-82350c00-fe89-11e9-8cfa-b4619ce96162.jpg)
 ***
 #### Discord Developer App Bot Token (https://discord.com/developers)
