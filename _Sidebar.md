@@ -12,6 +12,6 @@
 ## Plug-ins
 
 ## Commands
-* Full Command List
-    * Fun Commands
+* [Full Command List](https://github.com/Shirodork/The-Derp-Bot-3/blob/main/Documentation/Commands.md)
+    * [Fun Commands](https://github.com/Shirodork/The-Derp-Bot-3/blob/main/Documentation/FunCommandsFull.md)
     * WIP
