@@ -18,11 +18,14 @@ The framework of this bot is based on Spiderjockey02's bot.
 ### Installation
 * [Prerequisite Installations](https://github.com/Shirodork/The-Derp-Bot-3/wiki/Prerequisite-Installations)
 * [Installation Guide](https://github.com/Shirodork/The-Derp-Bot-3/wiki/Installation)
-
+---
 ### Plugins
 * Work in progress
-
+---
 ### Commands
-* Work in progress
-
+* [Master Command List](https://github.com/Shirodork/The-Derp-Bot-3/blob/main/Documentation/Commands.md)
+---
+#### Specific Command Categories
+* [Fun commands](https://github.com/Shirodork/The-Derp-Bot-3/blob/main/Documentation/FunCommandsFull.md)
+---
 WIP
