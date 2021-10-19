@@ -7,7 +7,7 @@ This is a multipurpose discord bot. The bot runs on Javascript and utilizes Node
 
 The bot is currently hosted on a small server. I will be upscaling the server at a later date. In the mean time, if you'd like to skip setting up your own, you can [Invite the Bot Here](https://discord.com/api/oauth2/authorize?client_id=578425401517408276&permissions=485846102&scope=bot)! Should you find any performance issues, let me know in the [Support Server](https://discord.gg/BzaMCHjYr4)]! 
 
-The framework of this bot is based on Spiderjockey02's bot. 
+Dev/pushes paused for a bit while I re-write a lot of code. 
 
 ### Useful Links
 - [Invite The Bot](https://discord.com/api/oauth2/authorize?client_id=578425401517408276&permissions=485846102&scope=bot)
